@@ -50,13 +50,13 @@ Interactive filters allow users to explore results by brand, product class, prod
 ## Project Screenshots
 
 ### Project Overview
-![Project Overview](Screenshots/project overview.png)
+![Project Overview](Screenshots/project_overview.png)
 
 ### Data Cleaning
-![Data Cleaning](Screenshots/data cleaning.png)
+![Data Cleaning](Screenshots/data_cleaning.png)
 
 ### Pivot Tables
-![Pivot Tables 1](Screenshots/pivot tables.png)
+![Pivot Tables 1](Screenshots/pivot_tables.png)
 
 ## Google Sheets Workbook
 
